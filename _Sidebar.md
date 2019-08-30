@@ -1,2 +1,2 @@
-**That simple MetroidVania**
+**[That simple MetroidVania](https://github.com/cupiniki/that-simple-metroidvania/wiki/That-Simple-MetroidVania)**
 * [Project Structure](https://github.com/cupiniki/that-simple-metroidvania/wiki/Project-Structure)
